@@ -1,0 +1,10 @@
+{
+  "root": "/workspace",
+  "files_scanned": 0,
+  "methods_found": 0,
+  "classes_found": 0,
+  "namespaces_found": 0,
+  "methods": [],
+  "edges": [],
+  "entrypoints": []
+}
